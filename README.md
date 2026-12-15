@@ -1,6 +1,6 @@
 # isonnymichael.github.io
-
-Personal portfolio website for Sonny Michael Wijaya — built with React, Vite, and Tailwind CSS. Deployed automatically to GitHub Pages via GitHub Actions.
+portofolio
+- dev1
 
 Live: [isonnymichael.github.io](https://isonnymichael.github.io)
 
